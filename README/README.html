@@ -1,0 +1,2177 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <meta name="keywords" content="">
+
+  <title>SPAMLY 14.8 - README</title>
+
+  <link rel="shortcut icon" href="/WEB/images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="WEB/fonts/font-awesome-4.3.0/css/font-awesome.min.css">
+  <link rel="stylesheet" type="text/css" href="WEB/css/stroke.css">
+  <link rel="stylesheet" type="text/css" href="WEB/css/bootstrap.css">
+  <link rel="stylesheet" type="text/css" href="WEB/css/animate.css">
+  <link rel="stylesheet" type="text/css" href="WEB/css/prettyPhoto.css">
+  <link rel="stylesheet" type="text/css" href="WEB/css/style.css">
+  <link rel="stylesheet" type="text/css" href="WEB/js/syntax-highlighter/styles/shCore.css" media="all">
+  <link rel="stylesheet" type="text/css" href="WEB/js/syntax-highlighter/styles/shThemeRDark.css" media="all">
+  <link rel="stylesheet" type="text/css" href="WEB/css/custom.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  
+  <style>
+    body, h1, h2, h3, h4, h5, h6, p, a, span {
+      font-family: 'Montserrat', sans-serif !important;
+    }
+  </style>
+</head>
+
+<body>
+
+   <!-- Preloader -->
+    <div id="preloader">
+        <img src="WEB/images/PRIMECOVE.jpg" alt="Loading..." />
+    </div>
+    <button onclick="topFunction()" id="myBtn" title="Go to top">
+        <i class="fa fa-chevron-up" aria-hidden="true"></i>
+    </button>
+     <style>
+    html.dark body {
+    background: #000000 url("./WEB/images/spamly.gif") no-repeat top right;
+    background-size: 600px auto;
+    color: #acabab;
+}
+ </style>
+   <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        
+        .bottom-left-image {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            width: 100px;
+            height: 100px;
+            z-index: 1000;
+        }
+    </style>
+        <img src="WEB/images/PRIMECOVE.jpg" class="bottom-left-image">
+     <style>
+        .notebook {
+            width: 100%;
+            max-width: 700px;
+            height: 220px;
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            padding: 10px;
+            font-family: Arial, sans-serif;
+            background-color: #000000;
+            line-height: 1.5;
+        }
+
+        .notebook::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .notebook::-webkit-scrollbar-thumb {
+            background-color: #888;
+            border-radius: 4px;
+        }
+
+        .notebook::-webkit-scrollbar-thumb:hover {
+            background-color: #555;
+        }
+    </style>
+ <style>
+        .video-container {
+            width: 100%;
+            max-width: 800px; 
+            margin: 0 auto;
+        }
+        video {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+ <style>
+    .config-container {
+        border: 1px solid #ccc;
+        background-color: #f5f5f5;
+        padding: 10px;
+        max-width: 700px;
+        margin: auto;
+        border-radius: 6px;
+        font-family: monospace;
+        font-size: 14px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    }
+    .config-container h2 {
+        background-color: #444;
+        color: #fff;
+        margin: -10px -10px 10px;
+        padding: 8px;
+        border-radius: 6px 6px 0 0;
+        font-size: 18px;
+        text-align: center;
+    }
+    .config-options {
+        list-style-type: none;
+        padding: 0;
+        margin: 10px 0;
+    }
+    .config-options li {
+        margin: 3px 0;
+        padding: 5px 8px;
+        border-radius: 3px;
+        font-size: 13px;
+        background-color: #fff;
+        color: #000;
+    }
+    .config-options li.config-selected {
+        background-color: #888;
+        color: #fff;
+    }
+    .config-options li:hover {
+        background-color: #ddd;
+        cursor: pointer;
+    }
+    .config-ok-button {
+        display: block;
+        margin: 15px auto 0;
+        padding: 5px 10px;
+        background-color: #bbb;
+        color: #000;
+        text-align: center;
+        border-radius: 4px;
+        font-size: 13px;
+        width: 60px;
+    }
+    .config-ok-button:hover {
+        background-color: #999;
+    }
+</style>
+    <style>
+    pre, code {
+        font-family: 'Fira Code', 'Courier New', monospace; 
+        font-size: 14px;
+        line-height: 1.6;
+        background-color: #2d2d2d; 
+        color: #f8f8f2;
+        padding: 15px;
+        border: 1px solid #444;
+        border-radius: 5px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    code .keyword {
+        color: #66d9ef;
+        font-weight: bold;
+    }
+
+    code .string {
+        color: #e6db74;
+    }
+
+    code .number {
+        color: #ae81ff;
+    }
+
+    code .comment {
+        color: #75715e;
+        font-style: italic;
+    }
+
+    code .function {
+        color: #a6e22e;
+    }
+
+    code .variable {
+        color: #f92672;
+    }
+</style>
+     <style>
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: #01010101;
+            border-radius: 5px; 
+        }
+
+        ::-webkit-scrollbar-track {
+            background-color: black; 
+        }
+    </style>
+<style>
+    .custom-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background-color: #fff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    .custom-table, .custom-table th, .custom-table td {
+        border: 1px solid #ddd;
+    }
+    .custom-table th, .custom-table td {
+        padding: 12px;
+        text-align: center;
+        height: 50px; 
+        vertical-align: middle; 
+    }
+    .custom-table th {
+        background-color: #000000;
+        color: white;
+        text-transform: uppercase;
+    }
+    .custom-table tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+    .custom-table tr:hover {
+        background-color: #f1f1f1;
+    }
+</style>
+    <script>
+        var mybutton = document.getElementById("myBtn");
+
+        window.onscroll = function() {
+            scrollFunction();
+        };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 1000 || document.documentElement.scrollTop > 1000) {
+                mybutton.style.display = "block";
+            } else {
+                mybutton.style.display = "none";
+            }
+        }
+
+        function topFunction() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.documentElement.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+        document.querySelector('html').classList.add('dark');
+
+        document.querySelector('#mode').addEventListener('click', () => {
+            document.querySelector('html').classList.toggle('dark');
+        });
+    });
+    </script>
+
+        <div class="container">
+            <section id="top" class="section docs-heading">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="big-title text-center">
+                          <img src="WEB/images/logo.png"  width="300">
+                        </div>
+                        <!-- end title -->
+                    </div>
+                    <!-- end 12 -->
+                </div>
+                <!-- end row -->
+                <hr>
+            </section>
+            <!-- end section -->
+
+            <div class="row">
+                <div class="col-md-3">
+                    <nav class="docs-sidebar" data-spy="affix" data-offset-top="300" data-offset-bottom="200" role="navigation">
+                        <ul class="nav">
+<li><a href="#line1">System</a></li>
+<li><a href="#line2">Setup and Configuration</a></li>
+<li><a href="#line3">Display and Functions</a></li>
+<li><a href="#line4">Account Creation</a></li>
+<li><a href="#line5">Monetization Strategies</a></li>
+<li><a href="#line5-1">What is CPA?</a></li>
+<li><a href="#line5-2">Lospollos (Network)</a></li>
+<li><a href="#line5-2-2">CrakRevenue (Network)</a></li>
+<li><a href="#line5-3">CPA Automation</a></li>
+<li><a href="#line5-3-1">PPV Adult Model - Auto</a></li>
+<li><a href="#line5-4">Telega - Marketplace</a></li>
+<li><a href="#line6">301 Redirect</a></li> 
+<li><a href="#line7">Providers</a></li>
+<li><a href="#line8">Niche Group Lists</a></li>   
+<li><a href="#line9">Finally</a></li>   
+<li><a href="#line10">Spamly Screens</a></li>
+<li><a href="#line11">Video Album</a></li>                        
+<li><a href="#line12">License and Disclaimer</a></li>
+
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="col-md-9">
+                    <section class="welcome">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                            
+                                <div class="row">
+                                    <div class="col-md-12 full">
+
+                                       
+                                        <div class="intro1" style="width: 400px; background-color: rgba(0, 0, 0, 0.8); color: white; padding: 10px; border-radius: 8px; font-family: Arial, sans-serif; font-size: 14px; line-height: 1.4; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);">
+    <ul style="list-style: none; margin: 0; padding: 0;">
+        <li style="margin-bottom: 8px;"><strong>VERSION : </strong>14.8</li>
+        <li style="margin-bottom: 8px;">
+            <strong>SUPPORT : </strong>
+            <a href="https://t.me/PRIMECOVE" target="_blank" style="color: #009acd; text-decoration: none;">@PRIMECOVE</a>
+        </li>
+        <li><strong>SOFTWARE LICENSE : </strong>LIFETIME</li>
+    </ul>
+</div>
+                                        <hr>
+                                      
+                                        <div>
+                                            <strong>About</strong>
+<p>Spamly is an advanced automation software designed to reach large audiences on Telegram and run effective advertising campaigns. Offering high scalability with parallel-running accounts, Spamly enhances engagement rates with features such as joining target groups, sending bulk messages, and leaving random reactions to other users' messages. Furthermore, its ability to respond automatically to incoming messages ensures a natural flow of communication. With these dynamic features, Spamly provides a powerful solution for reaching wide audiences, creating organic engagement, and executing successful marketing strategies. For those seeking impactful advertising and outreach on Telegram, Spamly is a game-changing tool.</p>
+<p>
+    On this page, you will find all the information about the software's parameters, how it operates, and the conditions under which it is used.
+</p>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- end row -->
+                            </div>
+                        </div>
+                    </section>
+
+                   <section id="line1" class="section">
+    <div class="row">
+        <div class="col-md-12 left-align">
+            <h2 class="dark-text">Professional System Recommendations<hr></h2>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+
+    <div class="row">
+        <div class="col-md-12">
+            <p>
+                To run a Telegram marketing bot efficiently and securely, we recommend a configuration that balances performance, security, and scalability. Below are the core setup details and their justifications.
+            </p>
+
+            <p><strong>Proxy and API Management</strong></p>
+            <p>
+                <strong>Proxy Usage:</strong> We recommend using one proxy for every eight accounts. This ensures:
+            </p>
+            <ul>
+                <li><strong>Security:</strong> Protects accounts by anonymizing traffic.</li>
+                <li><strong>Compliance:</strong> Minimizes the risk of being flagged for suspicious activities by Telegram.</li>
+                <br>
+                <li><strong>API Key Allocation:</strong> Each API key should be paired with eight accounts to effectively distribute the load and avoid API limitations.</li>
+            </ul>
+
+            <p><strong>Recommended Server Configuration</strong></p>
+            <p><strong>Operating System:</strong> <strong>Ubuntu 22.04 LTS</strong>, offering the following benefits:</p>
+            <ul>
+                <li>Stability and long-term support.</li>
+                <li>Compatibility with Python libraries and Telegram APIs.</li>
+            </ul>
+
+            <p><strong>Minimum Specifications:</strong></p>
+            <ul>
+                <li><strong>CPU:</strong> 1 Core Intel Xeon E5-2699v4.</li>
+                <li><strong>RAM:</strong> 2 GB DDR4 ECC.</li>
+                <li><strong>Storage:</strong> 30 GB NVMe SSD (for fast read/write operations).</li>
+                <li><strong>Network Speed:</strong> 1 Gbps port.</li>
+                <li><strong>Bandwidth:</strong> Unlimited.</li>
+            </ul>
+
+            <p>
+                This configuration is ideal for managing up to 24 Telegram accounts efficiently, enabling seamless operations such as messaging, joining groups, and maintaining user interactions.
+            </p>
+
+            <p><strong>Example Scenarios</strong></p>
+            <p><strong>1. Small-Scale Setup (8 Accounts):</strong></p>
+            <ul>
+                <li><strong>Proxy:</strong> 1 Proxy.</li>
+                <li><strong>API Key:</strong> 1 API key.</li>
+            </ul>
+
+            <p>This setup is sufficient for lightweight use cases such as targeted messaging or small group management.</p>
+
+            <p><strong>2. Medium-Scale Setup (48 Accounts):</strong></p>
+            <ul>
+                <li><strong>Proxy:</strong> 6 Proxies (1 Proxy for every 8 accounts).</li>
+                <li><strong>API Key:</strong> 6 API keys (1 API key for every 8 accounts).</li>
+            </ul>
+
+            <p><strong>Server Requirements:</strong></p>
+            <ul>
+                <li><strong>CPU:</strong> 2 Core Intel Xeon E5-2699v4.</li>
+                <li><strong>RAM:</strong> 4 GB DDR4 ECC.</li>
+                <li><strong>Storage:</strong> 40 GB NVMe SSD (for fast read/write operations).</li>
+                <li><strong>Network Speed:</strong> 1 Gbps port.</li>
+                <li><strong>Bandwidth:</strong> Unlimited.</li>
+            </ul>
+
+            <p>
+                This configuration is ideal for managing more accounts without sacrificing performance.
+            </p>
+
+            <p>
+                Using <strong>Ubuntu 22.04 LTS</strong> with the above specifications on a VPS ensures reliable performance for your Telegram bot. By adhering to the rule of <strong>1 proxy per 8 accounts</strong> and leveraging a powerful processor like Xeon E5-2699v4, your bot can handle complex tasks with ease while minimizing risks. At a competitive price of <strong>$4.99/month</strong>, this setup offers an excellent foundation for scaling your operations.
+            </p>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+</section>
+<!-- end section -->
+
+                    <section id="line2" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Bot Configuration<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<p><strong>1.1 API ID and API Hash</strong></p>
+<p>
+    API ID and API Hash are required for the bot to function. Follow these steps to obtain them:
+</p>
+<p>
+    1. Go to <a href="https://my.telegram.org">my.telegram.org</a>.<br>
+    2. Log in and select <strong>API Development Tools</strong>.<br>
+    3. Retrieve your API ID and API Hash.<br>
+    4. Add this information to the <strong>config/config.json</strong> file as follows:
+</p>
+<p><strong>Important:</strong> Obtain the API credentials from one of your 8 accounts. If you plan to start the software with 24 accounts, it is recommended to acquire API keys from the accounts you created. Additionally, avoid using a VPN when obtaining the API key, as Telegram does not provide APIs to accounts logged in via VPN, which will result in an 'ERROR' warning.</p>
+<p>
+<pre><code>"api_credentials": [
+    {
+        "api_id": "Your_API_ID",
+        "api_hash": "Your_API_HASH"
+    }
+]
+</code></pre>
+</p>
+
+<p><strong>1.2 Proxy Settings</strong></p>
+<p>
+    It is recommended to use a proxy to ensure a secure connection to Telegram. The bot is compatible with
+    <strong>SOCKS5 proxy</strong>. We suggest purchasing an exclusive IPV4 proxy.
+</p>
+ <p><strong>Important:</strong> Do not use mobile proxies or rotating proxies. </p>
+
+<p>Add your proxy details to the <strong>config/config.json</strong> file as follows:</p>
+
+<p><strong>Important:</strong> Purchase proxies based on the countries of the Telegram accounts you are creating or using. For example, if you are working with UK numbers (+44), we recommend purchasing UK proxies.</p>
+
+<pre><code>"proxies": [
+    {
+        "proxy_ip": "Proxy_IP_Address",
+        "proxy_port": Proxy_Port,
+        "proxy_login": "Proxy_Username",
+        "proxy_password": "Proxy_Password"
+    }
+]
+</code></pre>
+</p>
+
+<p><strong>1.3 Multi-Account and Proxy Distribution</strong></p>
+<p>
+    • The bot automatically distributes accounts evenly across proxies and API keys.<br>
+    • Example: If you have 32 accounts, 4 proxies, and 4 API keys, each proxy and API pair will be assigned approximately the same number of accounts.
+</p>
+<p><strong>Accounts — Proxy — API</strong></p>
+<table class="custom-table">
+    <thead>
+        <tr>
+            <th>Accounts</th>
+            <th>Proxy</th>
+            <th>API</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1-8</td>
+            <td>Proxy 1</td>
+            <td>API 1</td>
+        </tr>
+        <tr>
+            <td>9-16</td>
+            <td>Proxy 2</td>
+            <td>API 2</td>
+        </tr>
+        <tr>
+            <td>17-24</td>
+            <td>Proxy 3</td>
+            <td>API 3</td>
+        </tr>
+        <tr>
+            <td>25-32</td>
+            <td>Proxy 4</td>
+            <td>API 4</td>
+        </tr>
+    </tbody>
+</table><br>
+
+<p><strong>Sample Proxy Configuration: config/config.json</strong></p>
+<p>
+<pre><code>"proxies": [
+    {
+        "proxy_ip": "192.168.1.1",
+        "proxy_port": 1080,
+        "proxy_login": "user1",
+        "proxy_password": "pass1"
+    },
+    {
+        "proxy_ip": "192.168.1.2",
+        "proxy_port": 1080,
+        "proxy_login": "user2",
+        "proxy_password": "pass2"
+    }
+]
+</code></pre>
+</p>
+
+<p><strong>Sample API Configuration: config/config.json</strong></p>
+<p>
+<pre><code>"api_credentials": [
+    {
+        "api_id": "123456",
+        "api_hash": "abcdef1234567890abcdef1234567890"
+    },
+    {
+        "api_id": "123456",
+        "api_hash": "abcde21234567890abcdef1234567890"
+    }
+]
+</code></pre>
+                        </p>
+ <p><strong>Important:</strong> When modifying proxy parameters, ensure that commas (,) are correctly placed and that the last proxy or API setting does not have a trailing comma. Carefully review the examples provided above.</p>
+
+<p><strong>2. Configuring Advertising Messages</strong></p>
+<p><strong>2.1 Messages for Groups</strong><br>
+    • Add the group messages to be sent in the <em><strong>messages/message-public.txt</strong></em> file.<br>
+    • Each line should contain one message.<br>
+    • <strong>At least 150 unique messages</strong> should be added. Do not repeat the same message.<br>
+    • Avoid using emojis (some groups may flag them as spam).
+</p>
+<strong><p>(Adult) Here is a sample list;</strong></p>
+  <div class="notebook">
+        Hiii! <br>
+        Hii <br>
+        Can we have a chat? <br>
+        Hello! Hello! <br>
+        How are you? <br>
+        Hey!!! <br>
+        Let's create more! <br>
+        Hello!!! <br>
+        :)) <br>
+        Halooo! <br>
+        How are you? <br>
+        Heyyy! <br>
+        Yo, what’s good? <br>
+        Let’s chat for a bit? <br>
+        What’s up, what’s up?! <br>
+        How’s it goin’? <br>
+        Yo!!! <br>
+        Let’s make more cool stuff! <br>
+        Heyyy, what’s up? <br>
+        What’s good? <br>
+        How ya doin'? <br>
+        Helloooo! <br>
+        What’s up, everyone? <br>
+        Sup sup? <br>
+        Wanna chat for a sec? <br>
+        What’s happenin’? <br>
+        How’s life treatin' ya? <br>
+        Yo!!! <br>
+        Let's cook somethin' up! <br>
+        Heyyy!!! <br>
+        What’s crackin’? <br>
+        How ya feelin’? <br>
+        Hey, what’s goin' on? <br>
+        How you doin’, love? <br>
+        What you up to, babe? <br>
+        Hello, everyone. <br>
+        How are you? <br>
+        I'm so horny <br>
+        Anybody here? <br>
+        Send me a photo? <br>
+        Hahaha. <br>
+        so babyish <br>
+        my lips hurt <br>
+        I love my breasts, who wants to see them? <br>
+        I'm so hurt. <br>
+        Who's in tonight? <br>
+        Where are you from? <br>
+        I'm live. It's hot in here. <br>
+        I'm on fire. I think I'm wet. <br>
+        Does anyone have experience in a hot tub? <br>
+        How about I'm a hot woman looking for a hot gentleman? <br>
+        Oh, I'm bored. <br>
+        Does anyone live in America? Maybe we can talk and meet up. <br>
+        What are the qualities you look for in a woman? <br>
+        It's urgent. DM me, because my honey box is very wet. <br>
+        If anyone wants to video chat with me, just write. <br>
+        I'm available right now. <br>
+        I'll show you my beautiful body. <br>
+        If I'm too small, my mom is waiting for you guys. <br>
+        How old are you? <br>
+        If you want me, I can come to your city for one night. <br>
+        I'm not like other women. I'm real and hot. <br>
+        No need to say more. DM me. <br>
+        You must be a big boy. <br>
+        I like telegram <br>
+        What are you doing? <br>
+        Who wants to accompany you to the festival? <br>
+        I'll post my favorite video. DM me. <br>
+        Sugar Mommy, anyone? <br>
+        I made a porn video last night. I'll share it if you want. <br>
+        I'm seeing you in person. I'm a single lady. <br>
+        I want to be someone's wife on the phone. <br>
+        I'm a virgin <br>
+        It's very good here. <br>
+        who just sent me a photo? <br>
+        Which position is the best? <br>
+        Live or real? <br>
+        It's kind of nice here. <br>
+        Who's here? <br>
+        I'm livee <br>
+        I love getting fat. I wish someone would help me. <br>
+        I'm looking for a gentleman who can massage my whole body <br>
+    </div>
+    <br>
+    <p><strong>2.2 Forward Mode</strong></p>
+
+<p>
+    The <strong>Forward Mode</strong> allows accounts to automatically forward message links specified in 
+    <strong>message-public.txt</strong> to target groups. If a valid message link, such as 
+    <a href="https://t.me/telegram/366">https://t.me/telegram/366</a>, is added to a new line in the file, 
+    the system will forward that message to the designated groups.
+</p>
+
+<p>
+    <strong>Important Notes:</strong>
+    <ul>
+        <li>This feature should be used <strong>only</strong> in groups that allow forwarded messages.</li>
+        <li>Each line in <strong>message-public.txt</strong> can contain either a text message, a forwarded message link, or both.</li>
+        <li>It is possible to add multiple forwarded message links to different lines.</li>
+    </ul>
+</p>
+
+<p>
+    Ensure that the groups you are targeting accept forwarded messages to avoid potential restrictions or spam filtering.
+</p>
+<p><strong>2.3 Direct Messages (DM)</strong></p>
+<p>
+    • Add responses for user messages in the <em><strong>messages/message-dm.txt</strong></em> file.<br>
+    • Each line represents one response. Example:
+</p>
+<p>
+<pre><code>Hello! How can I assist you?
+Would you like to learn more about our products?
+Visit our website for more details!
+</code></pre>
+</p>
+<p>• The bot uses the messages sequentially and stops responding once all responses are exhausted.</p>
+
+<p><strong>3. Setting Up Groups</strong></p>
+<p>
+    List the groups in the <strong>config/group.txt</strong> file (one group per line):
+</p>
+<p>
+<pre><code>https://t.me/group1
+https://t.me/group2
+https://t.me/group3
+</code></pre>
+</p>
+<strong>Supported group connection types</strong>
+<p>
+<pre><code>https://t.me/joinchat/AAAAAFV7Example
+https://t.me/+F2_V_uKQVuUwNDRk
+@mygroup
+myawesomegroup
+</code></pre>
+</p>
+
+<p>
+    • A <strong>250-group limit per 16 accounts</strong> is recommended.<br>
+    • To add more groups, you can run multiple bots.
+</p>
+
+<p><strong>Example of Multiple Bots:</strong></p>
+<table class="custom-table">
+    <thead>
+        <tr>
+            <th>Bot Name</th>
+            <th>Groups</th>
+            <th>Accounts</th>
+            <th>API</th>
+            <th>Proxy</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Bot 1 (SPAMLY1)</td>
+            <td>250 groups</td>
+            <td>16 accounts</td>
+            <td>2 APIs</td>
+            <td>2 Proxies</td>
+        </tr>
+        <tr>
+            <td>Bot 2 (SPAMLY2)</td>
+            <td>250 groups</td>
+            <td>16 accounts</td>
+            <td>2 APIs</td>
+            <td>2 Proxies</td>
+        </tr>
+    </tbody>
+</table>
+<br>
+
+    <h1><strong>4. Server Setup</strong></h1>
+
+  <div class="video-container">
+        <video controls>
+            <source src="WEB/video/SETUP.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <h2>1. Download and Install Termius</h2>
+    <ol>
+        <li><strong>Go to the Website:</strong> Visit <a href="https://termius.com" target="_blank">https://termius.com</a>.</li>
+        <li><strong>Download the App:</strong>
+            <ul>
+                <li>Choose the version suitable for your operating system (Windows, macOS, Linux).</li>
+            </ul>
+        </li>
+        <li><strong>Install the Application:</strong>
+            <ul>
+                <li>Run the downloaded file and follow the installation instructions.</li>
+                <li>Use the default settings during the setup process.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2>2. Connect to an Ubuntu 22.04 Server</h2>
+
+    <h3>Prepare SSH Credentials</h3>
+    <ul>
+        <li><strong>Hostname/IP:</strong> The IP address of your server (e.g., 192.168.1.1).</li>
+        <li><strong>Username:</strong> The username for your server (e.g., root or username).</li>
+        <li><strong>Password/Private Key:</strong> Your SSH login password or private key file.</li>
+    </ul>
+
+    <h3>Connect via Termius</h3>
+    <ol>
+        <li><strong>Add a New Connection:</strong>
+            <ul>
+                <li>Open the Termius application.</li>
+                <li>Click on <strong>New Host</strong> from the top-left corner.</li>
+            </ul>
+        </li>
+        <li><strong>Enter Connection Details:</strong>
+            <ul>
+                <li><strong>Hostname:</strong> Enter your server's IP address.</li>
+                <li><strong>Username:</strong> Enter your server's username.</li>
+                <li><strong>Authentication:</strong> Provide your SSH password or select a private key.</li>
+            </ul>
+        </li>
+        <li><strong>Save and Test Connection:</strong>
+            <ul>
+                <li>Click <strong>Save</strong> to save the connection.</li>
+                <li>Click on the newly created connection to test SSH access to your server.</li>
+            </ul>
+        </li>
+    </ol>
+
+    <p>By following these steps, you can easily set up Termius and connect to your Ubuntu 22.04 server.</p>
+
+<p><strong>4.1 Uploading Files to the Server</strong></p>
+<p>• Upload the bot files to your server using <strong>SFTP</strong> <strong>(recommended directory: /home).</strong></p>
+
+<p><strong>4.2 Updating the Server</strong></p>
+<p>• Log in to the server and run the following command:</p>
+<p>
+<pre><code>sudo apt update && sudo apt upgrade -y
+</code></pre>
+</p>
+
+<p><strong>4.3 Installing Python and Required Libraries</strong></p>
+<p>• Install the necessary software:</p>
+<p>
+<pre><code>sudo apt install python3 python3-pip screen -y
+</code></pre>
+<p><strong>Important: </strong>During installation, you may encounter screens similar to the one below. Do not make any changes and press <strong>'OK'</strong>. An example screen is shown below:</p>
+      <div class="config-container">
+        <h2>Configuring openssh-server</h2>
+        <p>A new version (/tmp/tmp.gBeASVDRRJ) of configuration file /etc/ssh/sshd_config is available, but the version installed currently has been locally modified.</p>
+        <p>What do you want to do about modified configuration file sshd_config?</p>
+        <ul class="config-options">
+            <li>install the package maintainer's version</li>
+            <li class="config-selected">keep the local version currently installed</li>
+            <li>show the differences between the versions</li>
+            <li>show a side-by-side difference between the versions</li>
+            <li>show a 3-way difference between available versions</li>
+            <li>do a 3-way merge between available versions</li>
+            <li>start a new shell to examine the situation</li>
+        </ul>
+        <div class="config-ok-button">&lt;Ok&gt;</div>
+    </div>
+                        </p>
+                       <p>• Install Python libraries:</p>
+<p>
+<pre><code>pip3 install telethon pysocks socks pyfiglet
+</code></pre>
+</p>
+
+<p><strong>5. Running the Bot</strong></p>
+
+  <div class="video-container">
+        <video controls>
+            <source src="WEB/video/SCREEN.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+<p><strong>5.1 Starting a New Screen</strong></p>
+<p>
+<pre><code>screen -S SPAMLY
+</code></pre>
+</p>
+
+<p><strong>5.2 Running the Bot</strong></p>
+<p>
+<pre><code>cd /home/SPAMLY
+python3 main.py
+</code></pre>
+</p>
+
+<p><strong>5.3 Running Another Bot</strong></p>
+<p>
+<pre><code>screen -S SPAMLY2
+cd /home/SPAMLY2
+python3 main.py
+</code></pre>
+</p>
+
+<h1>Screen Commands</h1>
+<h2>1. screen -S name</h2>
+<p>Used to start a new screen session and assign it a name.</p>
+<p><strong>Example:</strong></p>
+<pre><code>screen -S SPAMLY
+</code></pre>
+<p>This command starts a new session named <strong>"SPAMLY"</strong>.</p>
+
+<h2>2. screen -d</h2>
+<p>Used to detach from a screen session, while the session continues to run.</p>
+<p><strong>Example:</strong></p>
+<pre><code>screen -d SPAMLY
+</code></pre>
+<p>This command detaches you from the <strong>"SPAMLY"</strong> session.</p>
+
+<h2>3. screen -r</h2>
+<p>Used to reattach to a detached screen session.</p>
+<p><strong>Example:</strong></p>
+<pre><code>screen -r SPAMLY
+</code></pre>
+<p>This command reattaches you to the <strong>"SPAMLY"</strong> session.</p>
+
+<h2><strong>Stopping the Bot</strong></h2>
+<p>
+    To stop the bot while it is running, you can use the following key combination:
+</p>
+<pre><code>CONTROL + C</code></pre>
+<p>This combination safely terminates the currently running Python bot.</p>
+<ol>
+    <li><strong>Step 1:</strong> Your bot is running in a screen session.</li>
+    <li><strong>Step 2:</strong> Press <strong>CONTROL + C</strong> simultaneously.</li>
+    <li><strong>Result:</strong> The bot process will be stopped.</li>
+</ol>
+
+<h2><strong>Returning to the Main Screen (Detaching the Session)</strong></h2>
+<p>
+    To return to your main screen without closing the screen session while the bot is running, you can use the following key combination:
+</p>
+<pre><code>CONTROL + A + D</code></pre>
+<p>This action detaches the screen session, allowing the bot to continue running in the background.</p>
+<ol>
+    <li><strong>Step 1:</strong> Your bot is running in a screen session.</li>
+    <li><strong>Step 2:</strong> Press <strong>CONTROL + A</strong>, then press <strong>D</strong>.</li>
+    <li><strong>Result:</strong> The screen session is detached, and you return to the server's main screen while the bot continues to run in the background.</li>
+</ol>
+
+<p><strong>6. Account Editing Features</strong></p>
+<p><strong>The bot edits accounts by randomly selecting from the following files:</strong></p>
+<p>
+    • <strong>Profile Picture</strong>: Selected from the <em>avatar</em> folder.<br>
+    • <strong>Story Video</strong>: Selected from the <em>story</em> folder.<br>
+    • <strong>Name Change</strong>: Selected from the <em>name.txt</em> file.<br>
+    • <strong>Biography</strong>: Selected from the <em>profiles.json</em> file.
+</p>
+
+<p><strong>Sample Configuration Files:</strong></p>
+<p><strong>config/edit_account/profiles.json:</strong></p>
+<pre><code>{
+    "biographies": ["Biography 1", "Biography 2"],
+    "story_captions": ["Story caption 1", "Story caption 2"]
+}
+</code></pre>
+
+<p><strong>Important:</strong> We do not recommend using this feature. If you decide to use it, avoid updating profiles for more than 6 accounts as this may result in account bans. If you encounter an issue with a specific account or need to change it, it is better to update only that account using the software.</p>
+
+<p><strong>Config.json:</strong> Test with a small number of accounts using the parameters below to achieve maximum efficiency. Be cautious, as excessive actions can quickly lead to account bans.</p>
+
+<h2><strong>General Settings</strong></h2>
+<ul>
+    <li><strong>MAX_GROUPS_PER_DAY:</strong> Maximum number of groups that can be joined per day.</li>
+    <li><strong>JOIN_DELAY:</strong> Time interval between joining groups (in seconds).</li>
+    <li><strong>MESSAGE_INTERVAL_MIN:</strong> Minimum time interval between messages (in seconds).</li>
+    <li><strong>MESSAGE_INTERVAL_MAX:</strong> Maximum time interval between messages (in seconds).</li>
+    <li><strong>MAX_REACTIONS_PER_GROUP:</strong> Maximum number of reactions per group.</li>
+    <li><strong>REACTION_MESSAGE_MAX:</strong> Maximum number of reactions per message.</li>
+    <li><strong>REACTION_INTERVAL:</strong> Delay interval between reactions (in seconds).</li>
+    <li><strong>PRIVATE_REPLY_DELAY:</strong> Delay before replying to private messages (in seconds).</li>
+    <li><strong>CYCLE_INTERVAL:</strong> Delay interval between cycles (in seconds).</li>
+</ul>
+
+<h2><strong>Spam Control Settings</strong></h2>
+<p>
+    When marked as spam, the bot increases delay settings and retries actions based on these settings. This prevents the bot from being flagged as spam due to excessive messaging or group joining.
+</p>
+<ul>
+    <li><strong>INITIAL_DELAY:</strong> Initial delay after being marked as spam (in seconds).</li>
+    <li><strong>MAX_ATTEMPTS:</strong> Maximum number of attempts for spam control.</li>
+    <li><strong>DELAY_MULTIPLIER:</strong> Multiplier to increase delay after failed attempts.</li>
+</ul>
+
+<h2>Other Settings</h2>
+<ul>
+    <li><strong>REPLY_GROUPING_PERIOD:</strong> Time interval for grouping replies (in seconds).</li>
+    <li><strong>LOG_SKIPPING_GROUPS:</strong> Logs the status of skipped groups.</li>
+</ul>
+
+<p>
+    With these settings, the bot manages delays between actions and performs tasks within specified limits.
+</p>
+
+<h2><strong>Recommended Spam Settings</strong></h2>
+<pre><code>    "max_groups_per_day": 20,
+    "max_groups_per_account": 190,
+    "join_delay": [30, 90],
+    "message_interval_min": 30,
+    "message_interval_max": 160,
+    "max_reactions_per_group": 1,
+    "reaction_message_max": 1,
+    "reaction_interval": [15, 40],
+    "private_reply_delay": 15,
+    "cycle_interval": 600,
+</code></pre>
+
+<p>
+   <strong>Within 2 days, the accounts will operate slowly and securely. <br>After that, you can increase the speed, but by no more than 15% to maintain stability.</strong>
+</p>
+
+<h2><strong>Accelerated Settings after (2 Days)</strong></h2>
+<pre><code>    "max_groups_per_day": 20,
+    "max_groups_per_account": 190,
+    "join_delay": [30, 70],
+    "message_interval_min": 30,
+    "message_interval_max": 90,
+    "max_reactions_per_group": 1,
+    "reaction_message_max": 1,
+    "reaction_interval": [15, 30],
+    "private_reply_delay": 15,
+    "cycle_interval": 500,
+</code></pre>
+
+<p>
+    By following the steps in this guide, you can easily configure and use your bot.
+</p>
+
+<section id="line3" class="section">
+    <div class="row">
+        <div class="col-md-12 left-align">
+            <h2 class="dark-text">Display and Functions<hr></h2>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+
+    <div class="row">
+     <img src="WEB/screens/S0.png" width="1000">
+     <br>
+     <br>
+     <ul>
+    <li><strong>1 - START BOT :</strong> All accounts start working in parallel. They join groups, send messages, and leave reactions based on the specified configuration settings.</li>
+    <li><strong>2 - ADD ACCOUNT :</strong> Add Telegram accounts to the software to generate session files in the session folder. This allows continuous use of accounts without logging in again. Accounts are added here.</li>
+    <li><strong>3 - CHECK PROXY :</strong> Check and test the proxies you’ve added to ensure they are working correctly.</li>
+    <li><strong>4 - EDIT PROFILE :</strong> Automatically update the profile picture, story, bio, name, and description for problematic or purchased session Telegram accounts. Can be applied to a single account or in bulk.</li>
+    <li><strong>5 - DELETE ACCOUNT :</strong> Delete accounts from here. Don’t worry, deleted accounts are saved in the system/delete_account folder and can be retrieved later. However, be cautious, as deleted accounts will remain in this folder.</li>
+    <li><strong>6 - EDIT CONFIG :</strong> Adjust spam processing timing settings here. For more detailed control, editing the config/config.json file is recommended.</li>
+    <li><strong>7 - CHECK SPAM SETTINGS :</strong> View and check your spam settings and their descriptions in this section.</li>
+    <li><strong>8 - LIST ACCOUNTS :</strong> View a list of active accounts in the software from here.</li>
+    <li><strong>9 - LIST DELETED ACCOUNTS :</strong> Access a list of deleted or banned accounts in this section.</li>
+</ul>
+
+    </div>
+    <!-- end row -->
+</section>
+<!-- end section -->
+
+<section id="line4" class="section">
+    <div class="row">
+        <div class="col-md-12 left-align">
+            <h2 class="dark-text">Telegram Accounts<hr></h2>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+
+    <div class="row">
+        <h1>Creating Telegram Accounts</h1>
+        <p>To create a Telegram account, you need a phone number capable of receiving an SMS verification code. These numbers can be obtained from recommended provider websites. It is advised to use UK-based numbers as they have lower suspension rates compared to other countries.</p>
+
+        <h2>Step-by-Step Guide to Creating a Telegram Account</h2>
+        <ol>
+            <li>
+                <strong>Add a Telegram Account:</strong> Open the Telegram Mobil App and click on the <em>"Add New Account"</em> option.
+            </li>
+            <li>
+                <strong>Using a VPN:</strong> Use a VPN to connect to the IP address of the country where the number is registered. This will enhance the security of your account.
+            </li>
+            <li>
+                <strong>Profile Setup:</strong>
+                <ul>
+                    <li>After creating the account, update the profile picture, bio, and display name fields.</li>
+                    <li>In the bio section, include the link to your channel starting with <strong>@</strong>. Avoid directly adding website links.</li>
+                </ul>
+            </li>
+            <li>
+                <strong>Enable Two-Factor Authentication (2FA):</strong>
+                <ul>
+                    <li>Each account should have a unique email address for 2FA activation.</li>
+                    <li>Consider using free email providers like <strong>Onet.pl</strong> for this purpose.</li>
+                    <li>Test the process by registering with one email address before acquiring multiple accounts.</li>
+                    <li>To obtain multiple email addresses, you can utilize platforms like <a href="https://dark.shopping" target="_blank">dark.shopping</a>.</li>
+                </ul>
+            </li>
+        </ol>
+
+        <h2>Pre-Made Account Option</h2>
+        <p>If you prefer not to create accounts manually, pre-made accounts can be a convenient alternative. These accounts come with ready-to-use session files, minimizing manual processes. You can acquire such accounts from trusted platforms like <a href="https://dark.shopping" target="_blank">dark.shopping</a>.</p>
+
+        <h3>Using Pre-Made Accounts</h3>
+        <ol>
+            <li>
+                <strong>Uploading Session Files:</strong> Load the session files of purchased accounts into the <strong>session</strong> folder located in your program directory.
+            </li>
+            <li>
+                <strong>Editing Profiles:</strong> To update profile pictures, bios, and other details, use the <strong>Edit Account</strong> feature available in the program.
+                <ul>
+                    <li>To automate these edits, open the <strong>edit account</strong> file in the <strong>config</strong> folder of the program and customize the necessary fields.</li>
+                    <li>The program will apply your specified avatars, bios, and content randomly to the accounts for efficient editing.</li>
+                </ul>
+            </li>
+        </ol>
+<br>
+        <p><strong>Important:</strong> We never recommend buying accounts. 96% of account sellers create accounts using desktop and Android emulators, which means the account is banned as soon as you log in.</p>
+        <p><strong>Important2:</strong> The software has bulk editing available, but you should avoid using it. Only use it for important, irreversible account edits during project changes. Bulk editing can result in 90% of accounts being banned. Manual editing is the best approach.</p>
+
+        </ul>
+    </div>
+    <!-- end row -->
+</section>
+<!-- end section -->
+
+<section id="line5" class="section">
+    <div class="row">
+        <div class="col-md-12 left-align">
+            <h2 class="dark-text">Earning Strategies with Telegram Automation<hr></h2>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+
+    <div class="row">
+        <h2>Introduction</h2>
+        <p>
+            Spamly is professional software that combines marketing and automation on Telegram to deliver maximum efficiency. Whether you are in the CPA (Cost Per Action), Adult, or Crypto sectors, Spamly enables you to effectively reach your target audience, increase your revenue, and scale your operations to larger extents.<br>This e-book will teach you how to use Spamly effectively in these sectors with strategies, examples, and tips.
+        </p>
+    </div>
+    <!-- end row -->
+</section>
+<!-- end section -->
+
+
+<section id="line5-1" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                             <h2 class="dark-text">What is CPA? (For Advertisers)<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<div class="row">
+    <p>CPA, or <strong>Cost Per Action</strong>, is a revenue model used by those looking to generate income online. It stands for "Cost Per Action," and in this model, as an advertiser, your job is to promote a specific product or service and encourage users to perform a specific action. This action could be registering, filling out a form, or making a purchase. Once the user completes the action, you receive payment.</p>
+    <p>This model is highly advantageous for advertisers (publishers) because it is entirely performance-based. You are paid for real results, which increases efficiency.</p>
+    
+    <h2>CPA Revenue Models and Operations for Publishers</h2>
+    <h3>1. Pay Per Lead (PPL) - Payment Per Registration</h3>
+    <p>You get paid when a user fills out a form or registers on a platform.</p>
+    <ul>
+        <li><strong>Advantage for Publishers:</strong> Since you are not expecting users to spend money, the conversion rate is higher. Suitable for quickly monetizing traffic.</li>
+        <li><strong>Example:</strong> Free membership applications to adult content platforms.</li>
+    </ul>
+
+    <h3>2. Pay Per Sale (PPS) - Payment Per Sale</h3>
+    <p>You earn when a user purchases a product or service via the link you provide. Payment is made once the user completes this action.</p>
+    <ul>
+        <li><strong>Advantage for Publishers:</strong> Offers higher revenue. Requires more valuable and quality traffic.</li>
+        <li><strong>Example:</strong> 30-50% commission from the sale of premium content subscriptions.</li>
+    </ul>
+
+    <h3>3. Revenue Share (RevShare) - Revenue Sharing</h3>
+    <p>In this model, you earn ongoing revenue based on the spending of the users you direct to a platform.</p>
+    <ul>
+        <li><strong>Advantage for Publishers:</strong> Provides long-term passive income. Your earnings continue as long as the user stays on the platform.</li>
+        <li><strong>Example:</strong> If you direct a user to an adult content platform, you earn 20-30% commission on every purchase made by that user.</li>
+    </ul>
+
+    <h2>Advantages of CPA for Publishers</h2>
+    <ul>
+        <li><strong>Performance-Based Income:</strong> Payments are solely based on users performing specific actions.</li>
+        <li><strong>Variety of Offer Options:</strong> Earn from actions such as product sales, registrations, or form completions.</li>
+        <li><strong>Ability to Monetize All Types of Traffic:</strong> High-quality traffic can be converted into higher earnings.</li>
+        <li><strong>Flexibility and Control:</strong> You can direct and optimize your traffic as you wish.</li>
+    </ul>
+
+    <p>As a publisher, the CPA model is one of the most effective ways to earn money online. By working with networks like <strong>Lospollos</strong>, you can benefit from a wide range of offers, high conversion rates, and flexible payment options.</p>
+    <p>Throughout our training, you will not only learn how to utilize these networks but also how to maximize efficiency with powerful tools like Spamly. With this knowledge, you can effectively manage your traffic and boost your earnings!</p>
+</div>
+
+                             <h2 class="dark-text">Popular Networks<hr></h2>
+
+<table class="custom-table">
+    <tr>
+        <th>Network</th>
+        <th>Website</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Lospollos</td>
+        <td>
+            <a href="https://lospollos.com">lospollos.com</a>
+        </td>
+        <td>Smartlink-based CPA network specializing in adult and dating offers.</td>
+    </tr>
+    <tr>
+        <td>CrakRevenue</td>
+        <td>
+            <a href="https://www.crakrevenue.com">crakrevenue.com</a>
+        </td>
+        <td>A well-known CPA network for adult, dating, and mainstream offers.</td>
+    </tr>
+    <tr>
+        <td>CPAMatica</td>
+        <td>
+            <a href="https://cpamatica.com">cpamatica.com</a>
+        </td>
+        <td>Offers a wide range of high-converting affiliate programs.</td>
+    </tr>
+    <tr>
+        <td>AdWorkMedia</td>
+        <td>
+            <a href="https://adworkmedia.com">adworkmedia.com</a>
+        </td>
+        <td>Specializes in content locking and lead generation offers.</td>
+    </tr>
+    <tr>
+        <td>ClickDealer</td>
+        <td>
+            <a href="https://www.clickdealer.com">clickdealer.com</a>
+        </td>
+        <td>Focuses on global performance marketing and CPA offers.</td>
+    </tr>
+</table>
+
+<!-- end row -->
+</section>
+<!-- end section -->
+
+<section id="line5-2" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Lospollos<hr></h2>
+                            </div>
+                            <!-- end col -->
+                        </div>
+                        <!-- end row -->
+
+                        <div class="row">
+
+                             <h2>1. What is Lospollos?</h2>
+<p>Lospollos is an Affiliate Network operating on the CPA (Cost Per Action) model. This network offers its users high-paying offers in various sectors. It is particularly effective in popular niches like <strong>Dating</strong>.</p>
+<ul>
+    <li><strong>High EPC:</strong> Provides higher earnings per click.</li>
+    <li><strong>Dynamic Redirection:</strong> Shows the most relevant offer based on user behavior.</li>
+    <li><strong>Easy Management:</strong> User-friendly panel for managing offers and earnings effortlessly.</li>
+    <li><strong>Telegram Compatible:</strong> Delivers effective results even with a single traffic source.</li>
+</ul>
+
+<h2>2. What is Smartlink?</h2>
+<p>Smartlink is a technology that combines multiple offers into a single link and redirects user traffic to the most suitable offers. Using Smartlink on platforms like Telegram enables quick and easy revenue generation.</p>
+<ul>
+    <li><strong>Single Link, Multiple Offers:</strong> Access all offers with one link instead of managing multiple offers separately.</li>
+    <li><strong>Dynamic Optimization:</strong> Automatically selects the highest-converting offer based on the user’s device, region, and behavior.</li>
+    <li><strong>Easy Implementation:</strong> Quickly shareable on Telegram, delivering high conversion rates.</li>
+</ul>
+<p><strong>How to Use Smartlink?</strong></p>
+<ol>
+    <li>Create a Smartlink for your target niche in the Lospollos panel.</li>
+    <li>Redirect your Smartlink URL using a quality domain.com address.</li>
+    <li>Share this link in Telegram groups or accounts you’ve identified.</li>
+    <li>Track and optimize your conversion rates as users click on the link.</li>
+</ol>
+
+<h2>3. Managing a Dating Campaign on Telegram</h2>
+<ol>
+    <li>
+        <strong>Find Target Groups:</strong>
+        <ul>
+            <li>Research <strong>adult groups</strong> suitable for the Dating niche on Telegram.</li>
+            <li>Focus on groups with active members, regular posts, and niche-appropriate content.</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Automation with Spamly:</strong>
+        <ul>
+            <li>Add the identified groups to the Spamly software.</li>
+            <li>Integrate your multiple accounts into Spamly to automatically join these groups.</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Redirect Using Profile Bios:</strong>
+        <ul>
+            <li>Add the link to your target channel in the bio section of your accounts.</li>
+            <li>As group members view your profile, they will be directed to your channel, where they can see your Smartlink promotion.</li>
+        </ul>
+    </li>
+    <li>
+        <strong>Share Smartlink in Your Target Channel:</strong>
+        <ul>
+            <li>Welcome users with engaging messages in your target channel.</li>
+            <li>Create content that promotes your Smartlink and encourages user action.</li>
+            <li>Post automated messages at regular intervals to ensure consistent conversions.</li>
+        </ul>
+    </li>
+</ol>
+
+<h2>4. Tips to Enhance Smartlink Performance</h2>
+<ul>
+    <li><strong>Prepare Effective Messages:</strong> Promote your Smartlink with short and engaging messages that grab users' attention.</li>
+    <li><strong>Timing is Key:</strong> Post during the most active hours in groups to increase visibility.</li>
+    <li><strong>Continuous Testing:</strong> Experiment with different message formats and strategies to identify the most effective ones.</li>
+</ul>
+
+<h2>5. Lospollos Payment Options</h2>
+<p>Lospollos offers various payment methods to ensure you can receive your earnings quickly and reliably:</p>
+<ul>
+    <li><strong>Capitalist:</strong> Minimum payout amount is $100.</li>
+    <li><strong>Paxum:</strong> Minimum payout amount is $100.</li>
+    <li><strong>USDT TRC20:</strong> Minimum payout amount is $100.</li>
+    <li><strong>Bitcoin:</strong> Minimum payout amount is $100 (4% transaction fee applied).</li>
+    <li><strong>Wire Transfer:</strong> Minimum payout amount is $1000.</li>
+</ul>
+   <p>If you wish to change your payment details, you can contact the Lospollos support team.</p>
+
+<p>With this guide, you can easily manage your Lospollos and Smartlink campaigns targeted at the Dating sector via Telegram. By implementing accurate targeting and strategies, you can increase your earnings. If you need more information or further assistance, I’ll be happy to help!</p>
+
+<h1>Steps to Register with Lospollos and Approval Process</h1>
+<p>Follow the steps outlined above to register with Lospollos and expedite the approval process. Below are detailed explanations about the registration steps and approval process.</p>
+
+<h2>1. Fill Out the Registration Form</h2>
+<p>Visit Lospollos’ official website and complete the registration form.<br>You can access the registration form here: <a href="https://www.lospollos.com/signup" target="_blank">Lospollos Registration Form</a>.</p>
+<p>Make sure to provide accurate and clear information in the form:</p>
+<img src="WEB/images/2.png" width="400">
+
+<p>You can register by modifying the Username, Email, and Telegram username as shown.</p>
+
+<h2>2. Highlight Your Education and Experience</h2>
+<p>During registration or communication, include the following information:</p>
+<ul>
+    <li>Clearly state that you have received training in affiliate marketing.</li>
+    <li>Share your past experiences to showcase your skills in traffic management and quality referrals. For example:</li>
+</ul>
+<pre><code>I have received training in affiliate marketing. <br>
+I can drive over 10,000 visitors daily through Telegram. <br>
+I have experience in creating campaigns targeting high conversion rates.
+</code></pre>
+
+<h2>3. Follow Up on the Approval Process</h2>
+<p>After your application, the Lospollos team typically responds within 24 hours. However:</p>
+<ul>
+    <li>Check your email (including inbox and spam/junk folders) regularly.</li>
+    <li>If you do not receive a response, send an email to the designated support address <a href="mailto:support@lospollos.com">support@lospollos.com</a> using the example below to inquire about the status of your application:</li>
+</ul>
+
+<pre><code>Hello, <br>
+My name is [Your Name], and I applied for registration with Lospollos 24 hours ago. <br>
+However, I have not received a response yet. My application details are as follows: <br>
+ - Full Name: [Your Name] <br>
+ - Email: [Your Email Address] <br>
+ - Traffic Source: [Telegram] <br>
+ - Traffic Volume: [10,000 daily hits] <br>
+ I would appreciate any assistance you can provide. <br>
+Thank you, <br>
+[Your Name]
+</code></pre>
+
+   <h2>4. Discover More with Our Guide</h2>
+<p>By reviewing our detailed strategy guide for Lospollos, you can:</p>
+<ul>
+    <li>Better optimize your traffic sources and enhance success in Smartlink usage.</li>
+</ul>
+<p>Follow the steps above to expedite your registration and approval process. Don’t hesitate to contact us for more information or guidance!</p>
+
+<p style="color: green;">If you are asked to provide visual proof of your experience or your application is rejected, please contact us. Don't worry, we can also assist you with alternatives such as Crakrevenue.com and Cpamatica.io.</p>
+
+<h1>Simple and Clear Explanations of Lospollos Terms</h1>
+<p>The table below explains how each term appears in real campaign data. Detailed explanations of each metric follow the table.</p>
+
+<table class="custom-table">
+    <tr>
+        <th>Country</th>
+        <th>Hits</th>
+        <th>Uniques</th>
+        <th>Clicks</th>
+        <th>Conversions</th>
+        <th>Ratio (%)</th>
+        <th>EPC ($)</th>
+        <th>Revenue ($)</th>
+    </tr>
+    <tr>
+        <td>USA</td>
+        <td>5000</td>
+        <td>3000</td>
+        <td>1500</td>
+        <td>300</td>
+        <td>20.0</td>
+        <td>0.6</td>
+        <td>900</td>
+    </tr>
+    <tr>
+        <td>Germany</td>
+        <td>4000</td>
+        <td>2500</td>
+        <td>1200</td>
+        <td>240</td>
+        <td>20.0</td>
+        <td>0.6</td>
+        <td>720</td>
+    </tr>
+    <tr>
+        <td>India</td>
+        <td>10000</td>
+        <td>7000</td>
+        <td>4000</td>
+        <td>800</td>
+        <td>20.0</td>
+        <td>0.4</td>
+        <td>1600</td>
+    </tr>
+    <tr>
+        <td>Brazil</td>
+        <td>7000</td>
+        <td>5000</td>
+        <td>2500</td>
+        <td>500</td>
+        <td>20.0</td>
+        <td>0.4</td>
+        <td>1000</td>
+    </tr>
+</table>
+
+<h2>Explanation of Terms</h2>
+<ol>
+    <li><strong>Country:</strong> The country from which the traffic originates. For example, traffic from the USA generated the highest revenue at $900.</li>
+    <li><strong>Hits:</strong> The total number of views for your link. Traffic from India recorded the highest number of hits at 10,000.</li>
+    <li><strong>Uniques:</strong> The number of unique visitors. India leads with 7,000 unique visitors.</li>
+    <li><strong>Clicks:</strong> The total number of clicks on the offer link. Brazil showed notable performance with 2,500 clicks.</li>
+    <li><strong>Conversions:</strong> The number of clicks that met the offer's requirements. The USA performed strongly with 300 conversions.</li>
+    <li><strong>Ratio:</strong> Conversion rate (Conversions / Clicks x 100). The conversion rate for all countries was calculated at 20%.</li>
+    <li><strong>EPC (Earnings Per Click):</strong> The average revenue per click (Revenue / Clicks). EPC was highest at $0.6 for the USA and Germany.</li>
+    <li><strong>Revenue:</strong> Total earnings from the campaign. India leads in total revenue with $1,600.</li>
+</ol>
+
+                        </div>
+                        <!-- end row -->
+                    </section>
+                    <!-- end section -->
+
+                    <section id="line5-2-2" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">CrakRevenue<hr></h2>
+                            </div>
+                            <!-- end col -->
+                        </div>
+                        <!-- end row -->
+
+                        <div class="row">
+
+  <section>
+    <h2>1. What is CrakRevenue and Why Should You Choose It?</h2>
+    <p>CrakRevenue is one of the largest and most reliable affiliate networks operating on the CPA (Cost Per Action) model. Unlike Lospollos, it allows you to select <strong>exclusive offers</strong>, giving you more control over your promotions. This feature enables targeted traffic management in high-converting niches, helping you maximize your earnings.</p>
+    <h3>Advantages of CrakRevenue:</h3>
+    <ul>
+      <li><strong>Exclusive Offers</strong>: High-paying offers tailored for Telegram marketing.</li>
+      <li><strong>Smartlink &amp; Individual Offers</strong>: Access all offers with a single link or choose individual high-converting offers.</li>
+      <li><strong>High EPC (Earnings Per Click)</strong>: Higher revenue compared to competitors.</li>
+      <li><strong>AI, Cam, Dating, and OnlyFans Offers</strong>: A wide variety of offers to match your marketing strategy.</li>
+      <li><strong>Spamly Integration</strong>: Full automation for marketing in Telegram groups.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>2. What Are the Most Profitable Offers on CrakRevenue?</h2>
+    <p>CrakRevenue is known for its high-paying offers across various industries. Some of the key categories include:</p>
+    <h3>a) OnlyFans Offers</h3>
+    <ul>
+      <li>Exclusive offers to help creators gain more followers.</li>
+      <li>Subscription-based revenue models for long-term earnings.</li>
+      <li>High percentage revenue share systems.</li>
+    </ul>
+    <h3>b) AI &amp; Cam Offers</h3>
+    <ul>
+      <li>Redirecting users to AI-based chat platforms.</li>
+      <li>Live streaming platforms and adult content services.</li>
+      <li>Both instant payment and long-term revenue-sharing models.</li>
+    </ul>
+    <h3>c) Dating Offers</h3>
+    <ul>
+      <li>High-converting offers for adult and dating content.</li>
+      <li>Systems designed to drive users directly to registration or payment.</li>
+      <li>Smartlink technology for automatic optimization.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>3. How to Register on CrakRevenue?</h2>
+    <ol>
+      <li>
+        <strong>Go to the Official CrakRevenue Registration Page:</strong>
+        ➤ <a href="https://www.crakrevenue.com/sign-up" target="_blank">Sign Up for CrakRevenue</a>
+      </li>
+      <li>
+        <strong>Fill in the Required Information:</strong>
+        <ul>
+          <li>Enter your name and email address.</li>
+          <li>Specify your Telegram and other traffic sources.</li>
+          <li>Select the types of offers you are interested in.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Complete Your Application:</strong>
+        <ul>
+          <li>After creating your account, the CrakRevenue team will review your application and get back to you shortly.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Once Your Account is Approved:</strong>
+        <ul>
+          <li>Gain access to exclusive offers.</li>
+          <li>Create a Smartlink and start generating revenue.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>4. How to Use Spamly for CrakRevenue Marketing on Telegram?</h2>
+    <p>Spamly is a software that provides full automation for Telegram marketing. You can use Spamly for your CrakRevenue campaigns to drive targeted traffic efficiently.</p>
+    <h3>Steps to Use Spamly:</h3>
+    <ol>
+      <li>
+        <strong>Select Target Groups</strong>
+        <ul>
+          <li>Find Telegram groups relevant to your niche.</li>
+          <li>Focus on groups with active users.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Start the Automation Process</strong>
+        <ul>
+          <li>Add multiple Telegram accounts to Spamly.</li>
+          <li>Automate joining target groups.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Add Your Channel Link to Your Profile Bio</strong>
+        <ul>
+          <li>Insert your Telegram channel link in your profile bio.</li>
+          <li>When users view your profile, they will be directed to your channel.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Include a Central Promotional Link in Your Channel</strong>
+        <ul>
+          <li>Pin a post in your channel with your CrakRevenue link.</li>
+          <li>Support the link with an engaging video or image to attract users.</li>
+          <li>Promote your channel to drive traffic to your offers.</li>
+        </ul>
+      </li>
+      <li>
+        <strong>Post Regularly</strong>
+        <ul>
+          <li>Schedule automatic messages in groups at regular intervals.</li>
+          <li>Use engaging content and persuasive messaging to encourage user actions.</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>5. Tips for Maximizing Conversions</h2>
+    <ul>
+      <li><strong>Target the Right Audience</strong> → Focus on adult, AI, and dating groups on Telegram.</li>
+      <li><strong>Write Effective Messages</strong> → Create short and compelling messages that grab attention.</li>
+      <li><strong>Timing is Key</strong> → Post during peak activity hours in groups.</li>
+      <li><strong>Test and Optimize</strong> → Experiment with different messages, headlines, and promotional strategies.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>6. CrakRevenue Payment Methods</h2>
+    <ul>
+      <li><strong>Bitcoin</strong> → Minimum payout: $500</li>
+      <li><strong>MassPay</strong> → Minimum payout: $100</li>
+      <li><strong>Paxum</strong> → Minimum payout: $100</li>
+      <li><strong>PayPal</strong> → Minimum payout: $100</li>
+      <li><strong>Wire Transfer</strong> → Minimum payout: $500</li>
+    </ul>
+    <p>Payments are made on a <strong>Net 30</strong> basis, with payouts issued on the <strong>1st and 15th of each month</strong>. If you need to update your payment details, you can do so in your CrakRevenue account under the <strong>Billing Information</strong> section.</p>
+  </section>
+
+
+                        </div>
+                        <!-- end row -->
+                    </section>
+                    <!-- end section -->
+
+<section id="line5-3" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                             <h2 class="dark-text">Automation Strategies<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<div class="row">
+
+<h2>Effective Marketing and Promotion for Telegram Channels</h2>
+
+<h2>1. Core Strategy: Engaging Channel and Accurate Targeting</h2>
+<ul>
+    <li><strong>Channel Name and Design:</strong> Choose an intriguing and attention-grabbing name (e.g., "@MeetGirls"). Ensure high-quality horizontal visuals in the channel to create trust and captivate users.</li>
+    <li><strong>Domain Usage:</strong> Use a <strong>custom domain address</strong> for your channel.<br>
+        This domain can be integrated with Smartlink to optimize your revenue flow.</li>
+    <li><strong>Targeted Messages:</strong>
+        <ul>
+            <li><strong>Public Messages:</strong> Avoid emojis and links as they may be flagged. Use only attention-grabbing and action-oriented messages.</li>
+            <li><strong>Private Messages:</strong> Use Spamly's private messaging settings to direct users to your channel or domain address.</li>
+        </ul>
+    </li>
+</ul>
+<br>
+<p><strong>EXAMPLE CHANNEL:</strong></p>
+<img src="WEB/images/3.png" width="400">
+<br>
+
+<h2>2. Automation Strategies with Spamly</h2>
+<ul>
+    <li><strong>Biography Messages:</strong>
+        Add call-to-action messages to the biographies of your Telegram accounts. Examples:
+        <ul>
+            <li>"Looking for fun? 👉 @MeetGirls"</li>
+            <li>"Don't wait, click now @MeetGirls"</li>
+        </ul>
+    </li>
+    <li><strong>Automatic Group Joining:</strong>
+        Use Spamly to have your accounts join Telegram groups relevant to your target niche. This drives traffic to your channel via the messages in the biographies.
+    </li>
+    <li><strong>Private Message Settings:</strong>
+        Activate Spamly's automatic private message feature. Send messages to users such as:
+        <ul>
+            <li>"Want to meet real people? Visit: yourdomain.com"</li>
+            <li>"Join now for exclusive content: @MeetGirls"</li>
+        </ul>
+    </li>
+</ul>
+<br>
+<p><strong>EXAMPLE ACCOUNTS:</strong></p>
+<img src="WEB/images/4.png" width="600">
+<br>
+
+<h2>3. Fake Subscribers and View Count Strategy</h2>
+<ul>
+    <li><strong>Fake Subscribers:</strong> Add 3-10K fake subscribers to your channel to attract attention. This helps new users trust the channel.</li>
+    <li><strong>Post View Increase:</strong> Boost the view count of the single post on your channel to 40-80K, creating an impressive first impression. This method is especially effective for drawing users to your channel as part of your advertising strategy.</li>
+</ul>
+
+<h2>4. Tips to Capture the Audience's Attention</h2>
+<ul>
+    <li><strong>Call-to-Action Messages:</strong> Use direct and engaging phrases in public messages:
+        <ul>
+            <li>"Hurry, limited spots available!"</li>
+            <li>"Hii how are youu?"</li>
+            <li>"Exclusive content just for you!"</li>
+        </ul>
+    </li>
+    <li><strong>High-Quality Visuals:</strong> Ensure that the horizontal visuals used in your channel are professional and appealing. The visuals should be designed to motivate users.</li>
+    <li><strong>Testing and Analysis:</strong> Analyze which messages yield the most conversions. Observe user behavior in different groups and channels to optimize your strategy.</li>
+</ul>
+
+<h2>5. Reducing the Risk of Getting Banned</h2>
+<ul>
+    <li><strong>Avoid Using Emojis and Links in Public Messages:</strong> To avoid being banned from groups, share simple yet attention-grabbing messages only.</li>
+    <li><strong>Regular Account Rotation:</strong> Regularly switch accounts to avoid drawing attention. Use proxies to securely manage each account.</li>
+</ul>
+
+<h2>6. Recommendations to Optimize the Strategy</h2>
+<ul>
+    <li><strong>Add More Groups:</strong> Find new groups on Telegram that match your target niche to expand your traffic sources.</li>
+    <li><strong>Track Conversions:</strong> Regularly monitor which messages and groups generate the most conversions. Remove ineffective groups from your strategy.</li>
+    <li><strong>Domain and Smartlink Testing:</strong> Analyze traffic from your custom domain and Smartlink to achieve better optimization.</li>
+</ul>
+
+<h2>In Conclusion</h2>
+<p>These automation strategies will help you create an effective marketing process on Telegram and boost your Smartlink conversions. With Spamly's power, you can easily reach your target audience through automated group joining, call-to-action messages, and impactful visuals. By designing an engaging channel, providing accurate redirections, and continuously optimizing your strategy, success in the Dating sector is within reach. Test and analyze your strategy to refine it continuously; this will ensure steady profits in the long run.</p>
+
+  </div>
+                        <!-- end row -->
+                    </section>
+                    <!-- end section -->
+
+
+   <section id="line5-3-1" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                             <h2 class="dark-text">Telegram PPV Automation<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<div class="row">
+
+
+    <p>Telegram’s "Pay-per-message" feature allows users to pay a fee to send a message. For every message sent, a payment is received, which can be withdrawn in <strong>TON Coin</strong>.</p>
+    
+    <p>This system can be easily implemented using <strong>Telegram channels and Spamly</strong> to create an automated revenue model.</p>
+    
+    <h2>How Does the System Work?</h2>
+    <ol>
+        <li><strong>Become a Telegram Premium Subscriber:</strong> To enable paid messages, the user must be a <strong>Telegram Premium</strong> subscriber.</li>
+        <li><strong>Activate Paid Messages:</strong> In Telegram’s privacy settings, users need to enable the <strong>Paid Messages</strong> feature and set a price per message.</li>
+        <li><strong>Create a Telegram Channel:</strong> Set up a Telegram channel where users can find <strong>models to chat with</strong>. These models can be <strong>AI-based bots or real individuals</strong>.</li>
+        <li><strong>Promote Using Spamly:</strong> Use Spamly to reach a wider audience and attract more users to the main channel.</li>
+        <li><strong>Users Start Chatting:</strong> Users click a button in the Telegram channel to start a conversation with a selected model.</li>
+        <li><strong>Earn Revenue Per Message:</strong> Each message sent is paid for by the user, and the earnings can be withdrawn as <strong>TON Coin</strong>.</li>
+    </ol>
+    
+    <h2>Advantages</h2>
+    <ul>
+        <li><strong>Passive Income:</strong> Earn money automatically as users send messages.</li>
+        <li><strong>AI or Real Models:</strong> The system can work with <strong>AI chatbots or human models</strong>.</li>
+        <li><strong>Easy Management:</strong> With Telegram and Spamly automation, the process requires minimal manual effort while maximizing revenue.</li>
+    </ul>
+    
+    <p>This system allows you to create a <strong>simple yet effective income stream</strong> using Telegram's built-in payment model.</p>
+
+    <h2>Additional Services</h2>
+    <p>If you require software to <strong>automatically send videos and media per message</strong>, we can provide a custom solution for you as a paid service.</p>
+
+
+
+
+  </div>
+                        <!-- end row -->
+                    </section>
+                    <!-- end section -->
+
+
+<section id="line5-4" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                               <h2 class="dark-text">Telega.io - Advertising Marketplace<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<div class="row">
+    
+
+ <h2>Establish Your Presence in the Advertising Marketplace</h2>
+    <p>Telega.io is a platform designed for advertising and publishing on Telegram. Many advertisers use this marketplace to connect with channel owners to grow their channels or groups, attract members to airdrop campaigns, or drive traffic to their websites. In return, these advertisers pay publishers to post advertisements on their channels. Telega.io acts as an intermediary platform facilitating these transactions.</p>
+    
+    <p>This guide focuses on how to generate revenue as a publisher on the platform. As a publisher, you can register, add your channels, and receive advertising offers to monetize your content.</p>
+    
+    <h3>Most In-Demand Channel Categories:</h3>
+    <ul>
+        <li>&bull; Crypto</li>
+        <li>&bull; Airdrop</li>
+        <li>&bull; Business</li>
+        <li>&bull; Economy</li>
+    </ul>
+    
+    <p>Channels with real, active, English-speaking members, particularly from the US and Europe, have a higher potential for revenue.</p>
+    
+    <h2>How to Get Started as a Publisher</h2>
+    <ol>
+        <li>Register as a publisher and verify your email.</li>
+        <li>Add your channel by selecting the "Add Channel" option and submitting it for approval.</li>
+        <li>Provide the necessary details:
+            <ul>
+                <li>&bull; Channel link</li>
+                <li>&bull; Category</li>
+                <li>&bull; A brief description of your channel and audience</li>
+            </ul>
+        </li>
+        <li>Select the advertisement type:
+            <ul>
+                <li>&bull; Advertisements are categorized based on their visibility duration.</li>
+                <li>&bull; Options include 1/24, 2/48, 3/72, etc.</li>
+                <li>&bull; Example: A 1/24 ad remains pinned for at least 1 hour and stays on the channel for 24 hours.</li>
+                <li>&bull; Publishers set the prices for each type, which must be approved by moderators.</li>
+            </ul>
+        </li>
+    </ol>
+    <p>Once submitted, moderator approval typically takes up to 48 hours.</p>
+    
+    <h2>Using Spamly to Grow Your Channel</h2>
+    <p>To receive more advertising offers and maximize earnings, Telegram channels need a large and active audience. Spamly is an automation tool that helps accelerate the growth of Telegram channels through targeted marketing strategies.</p>
+    
+    <ul>
+        <li>&bull; Spamly can automatically promote your channel in relevant Telegram groups where your target audience is active.</li>
+        <li>&bull; Automated messaging and engagement strategies can help you attract organic subscribers.</li>
+        <li>&bull; Spamly prevents spam detection by using smart scheduling and natural growth techniques.</li>
+    </ul>
+    
+    <h2>Payments and Commission Structure</h2>
+    <ul>
+        <li>&bull; Payment Schedule: Payments are processed three times per week.</li>
+        <li>&bull; Payment Methods: Bank transfer, Payeer, and cryptocurrency.</li>
+        <li>&bull; Commission: Telega.io deducts a 12.5% commission from your earnings, and the remaining balance is credited to your account.</li>
+    </ul>
+    
+    <h2>Channel Approval Requirements</h2>
+    <ul>
+        <li>&bull; Must have at least 1,000 subscribers.</li>
+        <li>&bull; No bot-generated or fake subscribers. Channels found to contain fake engagement will be rejected.</li>
+        <li>&bull; The channel must be at least 3 months old. (Inactive channels are acceptable if the first post is over 3 months old.)</li>
+        <li>&bull; No political content is allowed.</li>
+    </ul>
+    <p>Channels meeting these requirements have a 95% chance of passing moderator approval and receiving advertising offers.</p>
+    
+    <h2>Important Note</h2>
+    <p>Information on this platform may change over time. Before getting started, we recommend reviewing Telega.io’s website or FAQ section for the latest updates.</p>
+
+
+
+</div>
+<!-- end row -->
+                    </section>
+                    <!-- end section -->
+<section id="line6" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                              <h2 class="dark-text">CloudFlare 301 Redirect<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+<div class="video-container">
+        <video controls>
+            <source src="WEB/video/CLOUDFLARE.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <p>Page Rules or follow the steps below.</p>
+<div class="row">
+    <p>Without purchasing hosting, you can easily redirect your domain to another address using Cloudflare. This method not only reduces your costs but also protects the privacy of your domain. Cloudflare allows you to complete this process in just a few simple steps.</p>
+
+    <h2>Redirecting "All Incoming Requests" with Cloudflare Redirect Rules</h2>
+    <p>Follow these steps to redirect all incoming requests to another address:</p>
+
+    <h3>1. Log in to Your Cloudflare Account</h3>
+    <ul>
+        <li>Log in to your <a href="https://www.cloudflare.com/" target="_blank">Cloudflare</a> account.</li>
+        <li>Select the domain you want to set up the redirect for.</li>
+    </ul>
+
+    <h3>2. Go to the Rules Tab</h3>
+    <ul>
+        <li>In the control panel, click on the <strong>Rules</strong> tab.</li>
+        <li>Navigate to the <strong>Redirect Rules</strong> section.</li>
+    </ul>
+
+    <h3>3. Create a New Redirect Rule</h3>
+    <ul>
+        <li>Click on <strong>Create Redirect Rule</strong>.</li>
+        <li><strong>Rule Name:</strong> Give your rule a descriptive name (e.g., <strong>301 Redirect</strong>).</li>
+    </ul>
+
+    <h3>4. Select "All Incoming Requests"</h3>
+    <ul>
+        <li>In the <strong>If incoming requests match...</strong> section:</li>
+        <li>Select the <strong>All incoming requests</strong> option.</li>
+        <li>This ensures all requests to your domain will be redirected.</li>
+    </ul>
+
+    <h3>5. Set the Target URL and Status Code</h3>
+    <ul>
+        <li>In the <strong>Then...</strong> section:</li>
+        <li><strong>Type:</strong> Choose <strong>Static</strong>.</li>
+        <li><strong>URL:</strong> Enter the target URL for the redirect (e.g., <strong>https://mysmartlink.com</strong>).</li>
+        <li><strong>Status Code:</strong> Select <strong>301</strong>.</li>
+    </ul>
+
+    <h3>6. Set the Rule's Priority</h3>
+    <ul>
+        <li>In the <strong>Place at:</strong> section, select <strong>First</strong> as <strong>Select Order</strong>.</li>
+        <li>This ensures the rule is applied with the highest priority.</li>
+    </ul>
+
+    <h3>7. Save the Rule</h3>
+    <ul>
+        <li>Click the <strong>Save</strong> button to save your rule.</li>
+    </ul>
+
+    <h3>8. Test the Redirect</h3>
+    <ul>
+        <li>Send a request to your domain to confirm the redirect is working correctly.</li>
+    </ul>
+
+    <h2>Conclusion</h2>
+    <p>By following these steps, you can easily and effectively redirect all incoming requests to another address. This method is ideal for reducing hosting costs and protecting the privacy of your domain.</p>
+</div>
+<!-- end row -->
+
+
+<h2>Example Configuration</h2>
+<img src="WEB/images/5.png" width="800">
+</section>
+<!-- end section -->
+
+<section id="line7" class="section">
+    <div class="row">
+        <div class="col-md-12 left-align">
+            <h2 class="dark-text">Providers <hr></h2>
+        </div>
+        <!-- end col -->
+    </div>
+    <!-- end row -->
+
+    <p>The recommended service providers to meet the core requirements of your project are listed below. All providers are selected for their reliability and high performance standards.</p>
+    <table class="custom-table">
+        <tr>
+            <th>Service Type</th>
+            <th>Recommended Provider</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Server Service</td>
+            <td>
+                <a href="https://virtualine.net">virtualine.net</a><br>
+                <a href="https://alexhost.com">alexhost.com</a>
+            </td>
+            <td>Offers reliable, high-performance, and offshore hosting solutions.</td>
+        </tr>
+        <tr>
+            <td>Proxy Service</td>
+            <td>
+                <a href="https://proxy6.net">proxy6.net</a>
+            </td>
+            <td>Provides fast and secure SOCKS5 proxy support.</td>
+        </tr>
+        <tr>
+            <td>SMS Verification Service</td>
+            <td>
+                <a href="https://sms-activate.guru">sms-activate.guru</a><br>
+                <a href="https://smspva.com">smspva.com</a>
+            </td>
+            <td>Offers cost-effective solutions with a wide range of services and ease of use.</td>
+        </tr>
+        <tr>
+            <td>Domain Provider</td>
+            <td>
+                <a href="https://njal.la">njal.la</a>
+            </td>
+            <td>A privacy-focused and reliable domain provider.</td>
+        </tr>
+        <tr>
+            <td>VPN Service</td>
+            <td>
+                <a href="https://mullvad.net">mullvad.net</a>
+            </td>
+            <td>Provides high-quality VPN services prioritizing anonymity and privacy.</td>
+        </tr>
+    </table>
+
+
+                    </section>
+                    <!-- end section -->
+
+                    <section id="line8" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Niche Group Lists <hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<table class="custom-table">
+    <tr>
+        <th>Source Type</th>
+        <th>Links</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Telegram Group Lists</td>
+        <td>
+            <a href="https://combot.org/top/telegram/groups?lng=all&page=1">combot.org</a><br>
+            <a href="https://teleteg.com">teleteg.com</a>
+        </td>
+        <td>Popular platforms categorizing Telegram groups by various topics.</td>
+    </tr>
+    <tr>
+        <td>Alternative Group Directories</td>
+        <td>
+            <a href="https://telegramchannels.me">telegramchannels.me</a><br>
+            <a href="https://tlgrm.eu">tlgrm.eu</a>
+        </td>
+        <td>Provides numerous categories and search options for discovering groups and channels.</td>
+    </tr>
+    <tr>
+        <td>Telegram Channel Catalogs</td>
+        <td>
+            <a href="https://tgstat.com">tgstat.com</a><br>
+            <a href="https://telemetr.io">telemetr.io</a>
+        </td>
+        <td>Offers statistics and analytics for Telegram channels.</td>
+    </tr>
+    <tr>
+        <td>Popular Bot Lists</td>
+        <td>
+            <a href="https://botostore.com">botostore.com</a><br>
+            <a href="https://telegramic.org">telegramic.org</a>
+        </td>
+        <td>Platforms listing the most popular bots on Telegram.</td>
+    </tr>
+</table>
+
+                    </section>
+                    <!-- end section -->
+
+                    <section id="line9" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Finally <hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<p>Finally, you have learned everything and understood all the details.</p>
+    <p>
+        You have set up your server, installed the <strong>Spamly</strong> software, and configured the proxy and API keys. 
+        After adding groups, you have also set up both private and public messages, created accounts, and added them to the system.
+    </p>
+    <p>
+        Once you’ve completed the initial setup and customized the software to your needs, 
+        creating a new bot will be as simple as copying the configuration.
+    </p>
+    <p>
+        For subsequent setups, all you’ll need to do is add the accounts and start the process.
+    </p>
+    <p><strong>Thank you!</strong></p>
+
+                    </section>
+                    <!-- end section -->
+
+
+
+   <section id="line10" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Spamly Screens <hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+    <img src="WEB/screens/S0.png" alt="S0" width="950">
+    <img src="WEB/screens/S1.png" alt="S1" width="950">
+    <img src="WEB/screens/S2.png" alt="S2" width="950">
+    <img src="WEB/screens/S3.png" alt="S3" width="950">
+    <img src="WEB/screens/S4.png" alt="S4" width="950">
+    <img src="WEB/screens/S5.png" alt="S5" width="950">
+    <img src="WEB/screens/S6.png" alt="S6" width="950">
+    <img src="WEB/screens/S7.png" alt="S7" width="950">
+    <img src="WEB/screens/S8.png" alt="S8" width="950">
+    <img src="WEB/screens/S9.png" alt="S9" width="950">
+    <img src="WEB/screens/S10.png" alt="S10" width="950">
+
+                    </section>
+                    <!-- end section -->
+
+
+                      <section id="line11" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                                <h2 class="dark-text">Video Albums <hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<h2>Setup</h2>
+<div class="video-container">
+        <video controls>
+            <source src="WEB/video/SETUP.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <h2>Screens</h2>
+<div class="video-container">
+        <video controls>
+            <source src="WEB/video/SCREEN.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <h2>Cloudflare 301</h2>
+<div class="video-container">
+        <video controls>
+            <source src="WEB/video/CLOUDFLARE.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>    
+
+                    </section>
+                    <!-- end section -->
+
+                    <section id="line12" class="section">
+                        <div class="row">
+                            <div class="col-md-12 left-align">
+                            <h2 class="dark-text">Copyright and License Agreement<hr></h2>
+</div>
+<!-- end col -->
+</div>
+<!-- end row -->
+
+<div class="row">
+    <div class="col-md-12 full">
+        <hr>
+        <div class="intro1">
+            <ul>
+                <p><strong>IMPORTANT LEGAL NOTICE</strong></p>
+
+                <p>
+                This documentation is provided for educational and informational purposes only.
+                Legally binding terms are contained in the documents below.
+                </p>
+                
+                <ul>
+                    <li><strong>LICENSE:</strong> 
+                        <a href="SPAMLY/LICENSE.txt" target="_blank" rel="noopener noreferrer">
+                          SPAMLY/LICENSE.txt
+                        </a>
+                      </li>
+                      
+                      <li><strong>DISCLAIMER:</strong> 
+                        <a href="SPAMLY/DISCLAIMER.txt" target="_blank" rel="noopener noreferrer">
+                          SPAMLY/DISCLAIMER.txt
+                        </a>
+                      </li>
+                </ul>
+                
+                <p>
+                By using the software and materials, you agree to the LICENSE and DISCLAIMER.
+                If you do not agree, do not use the software and delete all copies.
+                </p>
+                
+                <p><strong>Age Responsibility:</strong>
+                Some referenced platforms or examples may be subject to age restrictions.
+                You are solely responsible for complying with all applicable laws and platform rules.
+                </p>
+                
+                <p><strong>Limited Support:</strong>
+                Limited technical support may be provided for up to three (3) days from purchase,
+                solely for installation and basic usage questions. No guarantees are made.
+                </p>
+           
+    
+                                </div>
+                            </div>
+                        </div>
+                        <!-- end row -->
+                    </section>
+                    <!-- end section -->
+                </div>
+                <!-- // end .col -->
+            </div>
+            <!-- // end .row -->
+        </div>
+        <!-- // end container -->
+    </div>
+    <!-- end wrapper -->
+
+    <script src="WEB/js/jquery.min.js"></script>
+    <script src="WEB/js/bootstrap.min.js"></script>
+    <script src="WEB/js/retina.js"></script>
+    <script src="WEB/js/jquery.fitvids.js"></script>
+    <script src="WEB/js/wow.js"></script>
+    <script src="WEB/js/jquery.prettyPhoto.js"></script>
+
+    <!-- CUSTOM PLUGINS -->
+    <script src="WEB/js/custom.js"></script>
+    <script src="WEB/js/main.js"></script>
+
+    <script src="WEB/js/syntax-highlighter/scripts/shCore.js"></script>
+    <script src="WEB/js/syntax-highlighter/scripts/shBrushXml.js"></script>
+    <script src="WEB/js/syntax-highlighter/scripts/shBrushCss.js"></script>
+    <script src="WEB/js/syntax-highlighter/scripts/shBrushJScript.js"></script>
+</body>
+</html>
