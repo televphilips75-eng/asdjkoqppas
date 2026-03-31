@@ -1,0 +1,3 @@
+These images are sequential video frames extracted from the original SETUP.mp4 video.
+They should be processed in numerical order (frame-001, frame-002, etc.) as a frame-by-frame representation of the video content.
+When analyzing, treat them as a continuous video sequence, not as independent images.

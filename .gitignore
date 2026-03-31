@@ -1,3 +1,4 @@
-# Ignore video files
-videos-ignore-this/
-README/WEB/video/
+# Only include README/ folder
+/*
+!README/
+!.gitignore

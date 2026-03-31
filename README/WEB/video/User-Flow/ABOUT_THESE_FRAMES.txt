@@ -1,0 +1,3 @@
+These images are sequential video frames extracted from the original User-Flow video.
+They should be processed in numerical order (user-flow_005, user-flow_006, etc.) as a frame-by-frame representation of the video content.
+When analyzing, treat them as a continuous video sequence, not as independent images.
